@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://g08001yl6lm5" path="res://mundo/mundo.gd" id="1_gb8mx"]
 [ext_resource type="TileSet" uid="uid://chvb84nnbjssx" path="res://mundo/tileset_mundo.tres" id="1_plq2l"]
 [ext_resource type="PackedScene" uid="uid://cyiw7x80avafr" path="res://entidades/jogador/jogador.tscn" id="1_qda3l"]
+[ext_resource type="PackedScene" uid="uid://bt2is4a8iy6j1" path="res://entidades/infectado/infectado.tscn" id="4_yp6t0"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2bgwa"]
 size = Vector2(148, 92)
@@ -32,3 +33,6 @@ offset_bottom = 32.0
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreaCasa" unique_id=1935297523]
 position = Vector2(240, 120)
 shape = SubResource("RectangleShape2D_2bgwa")
+
+[node name="Infectado" parent="." unique_id=2021731131 node_paths=PackedStringArray("alvo") instance=ExtResource("4_yp6t0")]
+alvo = NodePath("../Jogador")

@@ -27,7 +27,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "Você foi pego fora de casa ao anoitecer. 
+text = "Você foi derrotado.
 Pressione ENTER para tentar de novo."
 horizontal_alignment = 1
 vertical_alignment = 1

@@ -5,7 +5,7 @@ const DURACAO_NOITE: float = 15
 
 var tempo_decorrido: float = 0.0
 var fase: String = "dia"
-var dia_atual: int = 2
+var dia_atual: int = 1
 
 @onready var iluminacao: CanvasModulate = $Iluminacao
 @onready var relogio: Label = $HUD/Relogio
