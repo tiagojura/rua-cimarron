@@ -8,6 +8,7 @@ var fase: String = "dia"
 var dia_atual: int = 1
 
 @onready var iluminacao: CanvasModulate = $Iluminacao
+@onready var relogio: Label = $HUD/Relogio
 
 func _process(delta: float) -> void:
 	tempo_decorrido += delta
@@ -22,5 +23,14 @@ func _process(delta: float) -> void:
 		tempo_decorrido = 0.0
 		dia_atual = dia_atual + 1
 		iluminacao.color = Color(1.0, 1.0, 1.0, 1.0)
-		print("amanheceu, dia", dia_atual)
+		print("amanheceu, dia ", dia_atual)
+		
+	var tempo_falta: float = 0.0
+	
+	if fase == "dia":
+		tempo_falta = DURACAO_DIA - tempo_decorrido
+		relogio.text = "Dia " + str(dia_atual) + " - " + fase + " - " + str(int(tempo_falta)) + "s"
+	else:
+		tempo_falta = DURACAO_NOITE - tempo_decorrido
+		relogio.text = "Dia " + str(dia_atual) + " - " + fase + " - " + str(int(tempo_falta)) + "s"
 		
