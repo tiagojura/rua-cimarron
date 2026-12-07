@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://ohrgpg8q4gn"]
+
+[ext_resource type="Script" uid="uid://ukhwhsga3xb0" path="res://telas/tela_final.gd" id="1_vocq6"]
+
+[node name="Derrota" type="Control" unique_id=605975949]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vocq6")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=156829684]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=924379843]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Você foi pego fora de casa ao anoitecer. 
+Pressione ENTER para tentar de novo."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
