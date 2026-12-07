@@ -12,7 +12,7 @@ func _physics_process(_delta: float) -> void:
 	
 	if direcao != Vector2.ZERO:
 		
-		if abs(direcao_horizontal) > abs(direcao_vertical):
+		if abs(direcao_horizontal) >= abs(direcao_vertical):
 			if direcao_horizontal > 0:
 				ultima_direcao = "right"
 			else: 

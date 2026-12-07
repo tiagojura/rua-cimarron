@@ -5,7 +5,7 @@ extends CharacterBody2D
 
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 
-func _physics_process(delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	if alvo == null:
 		return
 		
@@ -30,7 +30,7 @@ func _physics_process(delta: float) -> void:
 	sprite.play("walk_" + lado)
 		
 	if global_position.distance_to(alvo.global_position) < 12:
-		get_tree().change_scene_to_file("res://telas/Derrota.tscn")
+		get_tree().change_scene_to_file("res://telas/derrota.tscn")
 	
 	
 	
