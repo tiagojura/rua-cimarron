@@ -1,7 +1,7 @@
 extends Node2D
 
-const DURACAO_DIA: float = 20
-const DURACAO_NOITE: float = 15
+const DURACAO_DIA: float = 30
+const DURACAO_NOITE: float = 45
 const CENA_INFECTADO = preload("res://entidades/infectado/infectado.tscn")
 
 var tempo_decorrido: float = 0.0
